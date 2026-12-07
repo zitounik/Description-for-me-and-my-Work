@@ -9,7 +9,6 @@ I design and build fast, accessible and conversion-focused websites with WordPre
 ## What I do
 
 - Custom WordPress themes and child themes
-- WooCommerce storefronts and template overrides
 - Landing pages and complete websites
 - Responsive UI/UX with HTML, CSS and JavaScript
 - Database setup and content structure
