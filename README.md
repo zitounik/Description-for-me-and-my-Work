@@ -2,26 +2,31 @@
 
 **Full-Stack Developer & Web Designer** based in Casablanca, Morocco 🇲🇦
 
-I design and build fast, accessible and conversion-focused websites with WordPress, PHP and modern front-end technologies.
+I design and build fast, accessible and conversion-focused websites with WordPress, WooCommerce, PHP and modern front-end technologies.
 
 ---
 
 ## What I do
-
+- Vibe coding for any type of web site
+- landing page for web site
+- generate the data base and information
+- using AI for a greate work
 - Custom WordPress themes and child themes
-- Accessible, responsive UI with HTML, CSS and JavaScript
-- Performance, accessibility and SEO fundamentals
-- Front-end animations and motion design with CSS and SVG
+- themz storefronts and template overrides
+- Responsive UI/UX with HTML, CSS and JavaScript
+-Performance, accessibility and SEO fundamentals
 
 ## Featured project
 
-### [Inergix 2026 — WordPress Theme](https://github.com/zitounik/inergix-2026-wordpress-theme)
+### [Inergix 2026 — WordPress](https://github.com/zitounik/inergix-2026-wordpress-theme)
 
-Custom WordPress theme for an IT & electronics brand: hand-built homepage sections, brand pages, use-case landing pages, responsive templates and reduced-motion motion graphics.
+Custom theme for an IT & electronics store: hand-built homepage sections, Inerboard brand pages, three use-case landing pages, theme overrides and reduced-motion, motion graphics.
+
+**Live:** [inergix.ma/2026](https://inergix.ma/2026/)
 
 ## Tech
 
-`WordPress` · `PHP` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub`
+`WordPress` · `PHP` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub` · `Laravel` · `Bootstrap` · `ui/UX` · `animation web site ` · `Vibe coding` · `IA`
 
 ## Let's connect
 
