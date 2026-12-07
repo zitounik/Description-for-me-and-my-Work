@@ -16,13 +16,19 @@ I design and build fast, accessible and conversion-focused websites with WordPre
 - AI-assisted development (vibe coding) for faster delivery
 - Web animations and motion design
 
-## Featured project
+## Featured projects
 
 ### [Inergix 2026 — WordPress](https://github.com/zitounik/inergix-2026-wordpress-theme)
 
 Custom theme for an IT & electronics store: hand-built homepage sections, Inerboard brand pages, three use-case landing pages, template overrides and reduced-motion motion graphics.
 
 **Live:** [inergix.ma/2026](https://inergix.ma/2026/)
+
+### [Inergix Storefront - WordPress](https://github.com/zitounik/inergix-storefront)
+
+Custom Astra child theme for an IT & office-equipment storefront: modular homepage sections, hand-coded inner-page templates, a CSS design-token layer, and motion with full reduced-motion support.
+
+**Live:** [new.inergix.ma](https://new.inergix.ma/)
 
 ## Tech
 
