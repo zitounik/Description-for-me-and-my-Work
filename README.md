@@ -2,28 +2,26 @@
 
 **Full-Stack Developer & Web Designer** based in Casablanca, Morocco 🇲🇦
 
-I design and build fast, accessible and conversion-focused websites with WordPress, WooCommerce, PHP and modern front-end technologies.
+I design and build fast, accessible and conversion-focused websites with WordPress, PHP and modern front-end technologies.
 
 ---
 
 ## What I do
 
 - Custom WordPress themes and child themes
-- WooCommerce storefronts and template overrides
-- Responsive UI/UX with HTML, CSS and JavaScript
+- Accessible, responsive UI with HTML, CSS and JavaScript
 - Performance, accessibility and SEO fundamentals
+- Front-end animations and motion design with CSS and SVG
 
 ## Featured project
 
-### [Inergix 2026 — WordPress / WooCommerce Theme](https://github.com/zitounik/inergix-2026-wordpress-theme)
+### [Inergix 2026 — WordPress Theme](https://github.com/zitounik/inergix-2026-wordpress-theme)
 
-Custom Astra child theme for an IT & electronics store: hand-built homepage sections, Inerboard brand pages, three use-case landing pages, WooCommerce overrides and reduced-motion motion graphics.
-
-**Live:** [inergix.ma/2026](https://inergix.ma/2026/)
+Custom WordPress theme for an IT & electronics brand: hand-built homepage sections, brand pages, use-case landing pages, responsive templates and reduced-motion motion graphics.
 
 ## Tech
 
-`WordPress` · `WooCommerce` · `PHP` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub`
+`WordPress` · `PHP` · `HTML5` · `CSS3` · `JavaScript` · `Git` · `GitHub`
 
 ## Let's connect
 
